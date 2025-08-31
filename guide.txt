@@ -1,0 +1,20 @@
+# 1) Make a new folder and enter it
+mkdir realtime-chat && cd realtime-chat
+
+# 2) Create the files as shown above (server.py, requirements.txt, public/*)
+
+# 3) (Recommended) Create and activate a virtual environment
+python -m venv .venv
+# Windows:
+.venv\Scripts\activate
+# macOS/Linux:
+source .venv/bin/activate
+
+# 4) Install dependencies
+pip install -r requirements.txt
+
+# 5) Run the dev server
+uvicorn server:app --reload --port 8000
+
+# 6) Open in your browser
+# http://localhost:8000

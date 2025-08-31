@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Real-Time Chat (FastAPI + WebSocket)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="/static/styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⚡ Real-Time Chat</h1>
+      <div class="status-dot" id="statusDot" title="Disconnected"></div>
+    </header>
+
+    <section class="join-row">
+      <input id="username" placeholder="Your name (e.g., Aparannha)" maxlength="24" />
+      <input id="room" placeholder="Room (e.g., lobby)" maxlength="32" />
+      <button id="joinBtn">Join</button>
+    </section>
+
+    <section class="chat-wrap">
+      <aside class="sidebar">
+        <h3>Room</h3>
+        <div id="roomName">—</div>
+        <h3>Online</h3>
+        <ul id="userList"></ul>
+      </aside>
+
+      <main class="chat">
+        <ul id="messages"></ul>
+        <div id="typing" class="typing"></div>
+        <form id="sendForm">
+          <input id="textInput" placeholder="Type a message…" autocomplete="off" />
+          <button type="submit">Send</button>
+        </form>
+      </main>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
